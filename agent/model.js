@@ -5,7 +5,7 @@ export const presets = {
   custom: { label: "自定义", url: "", model: "", contextTokens: 0 },
   openai: { label: "OpenAI", url: "https://api.openai.com/v1", model: "gpt-5.6-terra", contextTokens: 1050000 },
   deepseek: { label: "DeepSeek", url: "https://api.deepseek.com", model: "deepseek-flash", contextTokens: 1000000 },
-  gemini: { label: "Gemini", url: "https://generativelanguage.googleapis.com/v1beta/openai", model: "gemini-3.8-flash", contextTokens: 1048576 },
+  gemini: { label: "Gemini", url: "https://generativelanguage.googleapis.com/v1beta/openai", model: "gemini-4-hydrogen", contextTokens: 1048576 },
   modelscope: { label: "ModelScope", url: "https://api-inference.modelscope.cn/v1", model: "deepseek-ai/DeepSeek-V4.1-Flash", contextTokens: 0 },
 };
 
